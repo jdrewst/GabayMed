@@ -447,9 +447,9 @@ export function ProfilePage({ onBack }) {
   };
 
   const activeAvatarPreset = resolveAvatarPreset(profileData?.avatar, profileData?.gender);
-  const infoItemTheme = [...infoItemTheme, isDark && { backgroundColor: display.subCardBg, borderColor: display.border }];
-  const infoValueTheme = [infoValueTheme, { color: display.textPrimary }];
-  const infoLabelTheme = [infoLabelTheme, { color: display.textSecondary }];
+  const infoItemTheme = [styles.infoItem, isDark && { backgroundColor: display.subCardBg, borderColor: display.border }];
+  const infoValueTheme = [styles.infoValue, { color: display.textPrimary }];
+  const infoLabelTheme = [styles.infoLabel, { color: display.textSecondary }];
 
   return (
     <View style={[styles.profileScreen, { backgroundColor: display.bg }]}>
